@@ -1,0 +1,541 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Singgah Kudai - Nikmati Cita Rasa Asli Sumatra Selatan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-container": "#ffe9e4",
+                "on-background": "#261814",
+                "on-surface-variant": "#5a413a",
+                "tertiary-container": "#0076d0",
+                "surface-bright": "#fff8f6",
+                "inverse-primary": "#ffb59f",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-fixed-variant": "#004882",
+                "on-primary-container": "#fffbff",
+                "background": "#fff8f6",
+                "primary-container": "#d04415",
+                "on-tertiary": "#ffffff",
+                "secondary-fixed": "#eae1d9",
+                "surface-dim": "#efd4cd",
+                "secondary-fixed-dim": "#cdc5be",
+                "on-error-container": "#93000a",
+                "tertiary": "#005da6",
+                "secondary-container": "#eae1d9",
+                "surface-container-highest": "#f8ddd6",
+                "on-primary-fixed-variant": "#862300",
+                "on-tertiary-fixed": "#001c39",
+                "on-secondary-fixed": "#1f1b16",
+                "surface-container-high": "#fde2db",
+                "on-surface": "#261814",
+                "surface-variant": "#f8ddd6",
+                "surface-tint": "#af3000",
+                "primary-fixed-dim": "#ffb59f",
+                "primary": "#ab2f00",
+                "on-primary-fixed": "#3a0a00",
+                "tertiary-fixed-dim": "#a3c9ff",
+                "on-error": "#ffffff",
+                "primary-fixed": "#ffdbd1",
+                "outline-variant": "#e2bfb5",
+                "on-secondary-container": "#69635d",
+                "on-secondary": "#ffffff",
+                "inverse-surface": "#3d2d28",
+                "tertiary-fixed": "#d3e3ff",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#4b4640",
+                "error": "#ba1a1a",
+                "surface-container-low": "#fff1ed",
+                "secondary": "#635d57",
+                "outline": "#8e7068",
+                "surface": "#fff8f6",
+                "on-primary": "#ffffff",
+                "inverse-on-surface": "#ffede8",
+                "on-tertiary-container": "#fdfcff"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "xs": "4px",
+                "xl": "80px",
+                "margin-desktop": "64px",
+                "sm": "12px",
+                "margin-mobile": "16px",
+                "gutter": "20px",
+                "base": "8px",
+                "lg": "48px",
+                "md": "24px"
+            },
+            "fontFamily": {
+                "body-md": ["Be Vietnam Pro"],
+                "body-lg": ["Be Vietnam Pro"],
+                "headline-md": ["Playfair Display"],
+                "headline-lg-mobile": ["Playfair Display"],
+                "label-md": ["Be Vietnam Pro"],
+                "label-sm": ["Be Vietnam Pro"],
+                "headline-lg": ["Playfair Display"],
+                "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .songket-divider {
+            height: 2px;
+            background-image: linear-gradient(90deg, transparent 0%, #ab2f00 50%, transparent 100%);
+            opacity: 0.3;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 200px;
+            gap: 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-background/90 dark:bg-background/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">
+                Singgah Kudai
+            </div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-md">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary text-label-md font-label-md hover:text-primary transition-colors" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary transition-colors" href="#menu">Menu</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary transition-colors" href="#faq">FAQ</a>
+<a class="text-on-surface-variant dark:text-surface-variant text-label-md font-label-md hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-sm">
+<button class="scale-95 active:scale-90 transition-transform p-2 text-primary" onclick="toggleCart()">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="md:hidden p-2 text-primary" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center brightness-75" data-alt="A lush, high-resolution close-up of traditional South Sumatran Pindang Patin soup served in a handcrafted clay bowl. The vibrant orange broth glimmers under soft, natural morning light, surrounded by fresh lime slices, red chilies, and aromatic basil leaves. The background is a blurred traditional Indonesian kitchen with wooden textures and warm cream tones, creating an inviting and authentic gourmet atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC-Y1e4_KRGbdVOaKwVBZ4mWxZpjEE2UUoR7A_OCkIgh7peVNVzGD80LTHeI3QFuUW7NBT8uvE-2aKxPTOasS4bcP1xRbkV-It6VWZPu3CHR8WvVy0RUDRxnUiFrs4qoGMPyAFZz-UMRrXMrlL_RobW0Lb1jilYxzkrHb9XHg9lb-erOc-mZI2iX_qoi0ShFk4nOczPpNg7wa6CInjFUEkYLV1-Fr3H2SXSpSzL12F4mCAui9rKnDxo6g')"></div>
+</div>
+<div class="relative z-10 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl bg-surface-container-lowest/80 backdrop-blur-md p-lg rounded-xl shadow-lg border border-white/20">
+<img alt="Singgah Kudai Logo" class="w-32 mb-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEWfgxE25H3gHvD0XFOpgId1czgmjq4oC3HoI9AXU_MwX681b6APzZCLFMFdDZ4Fn3ffktsJug_SMsbxMbZkZ-IPBX00F0TDstgJURWcl0yb_sw_wUaj-0h4qD6EMNcHI0Z6H771im-X6pM_md6-RvCZWnP3WWdxjC2MjNM8V7WGXPZpFwF20hfVXW7cphvqsiVyXwH7QyGdCuq028yK9qZkH_MG97AEm7nGXJIUQc0Fl6jnq--kGMHjvEFgR_Xki9N9E">
+<h1 class="text-display-lg font-display-lg text-primary mb-sm leading-tight">
+                    Nikmati Cita Rasa Asli Sumatra Selatan
+                </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-lg">
+                    Warung makan legendaris yang menghadirkan kehangatan masakan rumah khas Palembang ke meja Anda dengan bahan pilihan.
+                </p>
+<div class="flex gap-md">
+<a class="bg-primary text-on-primary px-xl py-4 rounded-lg font-bold hover:brightness-110 transition-all scale-100 active:scale-95 text-center" href="#menu">
+                        Lihat Menu
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us -->
+<section class="py-xl bg-surface" id="about">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div class="relative h-[500px] rounded-xl overflow-hidden shadow-sm">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic medium shot of an elderly Indonesian chef carefully preparing traditional Palembang Pempek. The chef's weathered hands are dusting flour over the dough on a rustic wooden table. Warm, golden hour light streams through a window, highlighting the fine flour dust in the air. The scene is filled with authentic kitchen artifacts, ceramic jars, and woven bamboo baskets, emphasizing heritage and culinary craftsmanship." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBBvwvrEZGaVW4BVSERY5xia_dlMDYlfSdURSoUWOhg9jJQmleFaTNJYnTiCGMSEZNLUvMb6QPi4vWrCaVZ-JrhP7AwcIwDXQ9pSwhtgGV14YpEnIPb5He-wnUcv-z_oaFhjcYj6OSyCg5QQVlECSIJTi3bTCYsKyt50dEj_TfN8js725zLLOZ0OdBx1sjV9zX0mB8RyjV3QKi7KRJGa1WnC1JAKkTBzEl4lsDhQ8IxdBfqIcbcNHsgIQ')"></div>
+</div>
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-md">Heritage in Every Bite</h2>
+<div class="songket-divider mb-md"></div>
+<p class="text-body-lg font-body-lg text-on-surface mb-md leading-relaxed">
+                        Singgah Kudai lahir dari kerinduan akan rasa autentik dapur nenek di Palembang. Berawal dari warung kecil di pinggir jalan, kami menjaga setiap resep tradisional tetap murni.
+                    </p>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-lg">
+                        Kami hanya menggunakan rempah asli Sumatra dan teknik memasak lambat (slow-cooking) untuk memastikan bumbu meresap sempurna ke setiap serat bahan, menciptakan harmoni rasa asam, pedas, dan gurih yang tak terlupakan.
+                    </p>
+<div class="grid grid-cols-2 gap-md">
+<div class="bg-secondary-container p-md rounded-lg">
+<span class="text-display-lg font-display-lg text-primary block">25+</span>
+<span class="text-label-md font-label-md text-on-secondary-container">Tahun Warisan Kuliner</span>
+</div>
+<div class="bg-secondary-container p-md rounded-lg">
+<span class="text-display-lg font-display-lg text-primary block">100%</span>
+<span class="text-label-md font-label-md text-on-secondary-container">Bahan Alami &amp; Autentik</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-xl bg-surface-container-low" id="menu">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-xl">
+<h2 class="text-headline-lg font-headline-lg text-primary mb-sm">Menu Unggulan</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant">Pilihan terbaik dari kekayaan laut dan sungai Sumatra Selatan.</p>
+</div>
+<!-- Category Filter (Simplified Desktop) -->
+<div class="flex flex-wrap justify-center gap-sm mb-lg">
+<button class="bg-primary text-on-primary px-md py-2 rounded-full text-label-md font-label-md">Semua</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-md py-2 rounded-full text-label-md font-label-md hover:bg-surface-container transition-colors">Pempek</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-md py-2 rounded-full text-label-md font-label-md hover:bg-surface-container transition-colors">Pindang</button>
+<button class="bg-white border border-outline-variant text-on-surface-variant px-md py-2 rounded-full text-label-md font-label-md hover:bg-surface-container transition-colors">Minuman</button>
+</div>
+<!-- Products Bento/Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Product 1 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col group">
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A professional food photography shot of Pempek Kapal Selam, a large fishcake filled with egg, sliced into pieces on a white ceramic plate. It is drizzled with dark, rich Cuko sauce and topped with fresh cucumber cubes and ebi powder. The lighting is bright and crisp, highlighting the crispy outer texture of the pempek against a minimalist cream background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqlEISR8WhYCVbGY4RrW7ErJr4wf4E9kbV4weqzQfmBBuT63937KVm2Jg-WJXm_E9aePpfSB3BzYbt-nk4DtSlR2TRwfTmedabO-2tILKQdeJTta1bBop5-kXkaTPSymvmsLsBEjjCxV9RxCxO8ANxjOVNrFtmBXvUWtzG46nrG7jFpp_1A-bZl-H5wgEO7dLvm2ffBEA8geAvWiFJMXy0wPNf3xoOPWmqK-rHbMqOM_YuTvwn_sdP1Q')"></div>
+<div class="absolute top-4 right-4 bg-terakota text-white bg-primary px-3 py-1 rounded-full text-label-sm font-label-sm">Favorit</div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="text-headline-md font-headline-md text-on-background">Pempek Kapal Selam</h3>
+<span class="text-primary font-bold text-headline-md">Rp35k</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-lg">Pempek besar isi telur utuh dengan kuah cuko autentik pedas asam manis.</p>
+<button class="mt-auto w-full py-3 border-2 border-primary text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2" onclick="addToCart('Pempek Kapal Selam', 35000)">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_basket">shopping_basket</span>
+                            Tambah ke Keranjang
+                        </button>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col group">
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A top-down gourmet shot of Pindang Patin, a clear catfish soup from South Sumatra. The fish is tender and white, swimming in a translucent yellow-orange broth infused with pineapple, tomatoes, and chili. The bowl sits on a traditional woven mat next to a bowl of steamed white rice. Vibrant greenery and earthy textures dominate the composition." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCd-FSIAyI5fO8SOiud0QfNSH2Gj6sh8YCplff_JeZF40-jHvr9_78LKtq2z7huWIM22sMt7kUBIJyQAwNvcHyTMlHeAjh7UgbffC13qnd3Mn58Zfhb26ANg-RQ-OQgIFLvQTMqMqfawmuHIw3TWvUXUakBBM8zt9na8Dk5j5cg_2nCtSBvpnRFhtEnOjAIM8avknf3FdTghf4pZ5zxoVne8_EDQkcKaTIzUv3sKtul9l5N2mhHAdf4aQ')"></div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="text-headline-md font-headline-md text-on-background">Pindang Patin</h3>
+<span class="text-primary font-bold text-headline-md">Rp45k</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-lg">Ikan Patin segar dengan kuah kuning asam pedas yang segar dengan irisan nanas.</p>
+<button class="mt-auto w-full py-3 border-2 border-primary text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2" onclick="addToCart('Pindang Patin', 45000)">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_basket">shopping_basket</span>
+                            Tambah ke Keranjang
+                        </button>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col group">
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully presented plate of Mie Celor, Palembang noodle soup in thick coconut milk and shrimp broth. The dish is garnished with hard-boiled eggs, fried shallots, and fresh chives. Steam rises from the creamy, pale-orange broth, suggesting it was just served. Elegant, warm-toned lighting creates a sense of comfort and luxury." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuApLCsK5n_QSxMuzjLbgyEK5y8_BpOSh29vacBq9Ox0mYeaeOqTg44AB2MQceZrrMj4icRlKir3SGsf_j1bdruHw8OeoF93H4Lry-corKxLqyDuy7bFgGqHlYE_zTPsyy8p_EDNoz6C3uXKnQ0proDJDEP8XdmdtzPoDRMhaXW2dQeA1anlcAuYY7eWK-43FEIPYX5tDM1pdAUzcYQY8AxCvq-uC0v4q-dC5dY0i2VSSMmKPJggge7ZLw')"></div>
+</div>
+<div class="p-md flex-grow flex flex-col">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="text-headline-md font-headline-md text-on-background">Mie Celor</h3>
+<span class="text-primary font-bold text-headline-md">Rp30k</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant mb-lg">Mie kuning tebal dengan kuah santan kaldu udang yang kental dan gurih.</p>
+<button class="mt-auto w-full py-3 border-2 border-primary text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2" onclick="addToCart('Mie Celor', 30000)">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_basket">shopping_basket</span>
+                            Tambah ke Keranjang
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-xl bg-background border-y border-outline-variant/20">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg text-center">
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="verified">verified</span>
+</div>
+<h4 class="text-headline-md font-headline-md mb-xs">Authentic</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Resep turun-temurun asli dari Sumatra Selatan tanpa kompromi.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="flatware">flatware</span>
+</div>
+<h4 class="text-headline-md font-headline-md mb-xs">Quality Ingredients</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Hanya menggunakan Ikan Tenggiri kualitas premium dan rempah segar.</p>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mb-md text-primary">
+<span class="material-symbols-outlined text-[32px]" data-icon="set_meal">set_meal</span>
+</div>
+<h4 class="text-headline-md font-headline-md mb-xs">Traditional Recipes</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">Cuko hitam legendaris dengan gula aren murni dari Lubuk Linggau.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-xl bg-surface" id="faq">
+<div class="max-w-3xl mx-auto px-margin-mobile">
+<h2 class="text-headline-lg font-headline-lg text-primary text-center mb-xl">Pertanyaan Umum</h2>
+<div class="space-y-md">
+<!-- Accordion 1 -->
+<div class="border border-outline-variant rounded-lg overflow-hidden bg-white">
+<button class="w-full flex justify-between items-center p-md text-left font-bold text-on-surface" onclick="toggleAccordion(this)">
+<span class="">Apakah bisa pesan antar untuk area luar kota?</span>
+<span class="material-symbols-outlined transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300">
+<div class="p-md text-body-md text-on-surface-variant bg-surface-container-low border-t border-outline-variant">
+                            Ya, kami melayani pengiriman Pempek frozen ke seluruh Indonesia menggunakan layanan kilat 1 hari sampai untuk menjaga kesegaran.
+                        </div>
+</div>
+</div>
+<!-- Accordion 2 -->
+<div class="border border-outline-variant rounded-lg overflow-hidden bg-white">
+<button class="w-full flex justify-between items-center p-md text-left font-bold text-on-surface" onclick="toggleAccordion(this)">
+<span class="">Apakah bahan yang digunakan Halal?</span>
+<span class="material-symbols-outlined transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300">
+<div class="p-md text-body-md text-on-surface-variant bg-surface-container-low border-t border-outline-variant">
+                            Singgah Kudai menjamin 100% kehalalan seluruh menu dan bahan baku yang kami gunakan di dapur kami.
+                        </div>
+</div>
+</div>
+<!-- Accordion 3 -->
+<div class="border border-outline-variant rounded-lg overflow-hidden bg-white">
+<button class="w-full flex justify-between items-center p-md text-left font-bold text-on-surface" onclick="toggleAccordion(this)">
+<span class="">Kapan jam operasional warung?</span>
+<span class="material-symbols-outlined transition-transform" data-icon="expand_more">expand_more</span>
+</button>
+<div class="max-h-0 overflow-hidden transition-all duration-300">
+<div class="p-md text-body-md text-on-surface-variant bg-surface-container-low border-t border-outline-variant">
+                            Kami buka setiap hari mulai pukul 10.00 hingga 21.00 WIB. Untuk hari libur nasional harap konfirmasi melalui WhatsApp.
+                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl bg-primary text-on-primary">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="text-headline-lg font-headline-lg text-center mb-xl">Apa Kata Mereka?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<div class="bg-white/10 backdrop-blur-sm p-md rounded-xl border border-white/20">
+<div class="flex items-center gap-2 mb-sm">
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-md text-body-md">"Pempek Kapal Selam-nya juara! Ukurannya besar, telurnya matang sempurna, dan cukonya itu lho... nendang banget!"</p>
+<div class="text-label-md font-label-md">- Anita, Food Enthusiast</div>
+</div>
+<div class="bg-white/10 backdrop-blur-sm p-md rounded-xl border border-white/20">
+<div class="flex items-center gap-2 mb-sm">
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-md text-body-md">"Pindang Patin terbaik di kota. Rasa asam nanasnya segar sekali, ikannya tidak amis sama sekali. Langganan kantor."</p>
+<div class="text-label-md font-label-md">- Pak Budi, Pegawai Swasta</div>
+</div>
+<div class="bg-white/10 backdrop-blur-sm p-md rounded-xl border border-white/20 hidden lg:block">
+<div class="flex items-center gap-2 mb-sm">
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-yellow-400" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic mb-md text-body-md">"Servisnya ramah dan pengiriman cepat. Pempek bekunya dikemas sangat rapi dan aman. Sangat direkomendasikan!"</p>
+<div class="text-label-md font-label-md">- Sari, Ibu Rumah Tangga</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location -->
+<section class="py-xl bg-surface-container-low" id="contact">
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg">
+<!-- Location Info -->
+<div>
+<h2 class="text-headline-lg font-headline-lg text-primary mb-md">Kunjungi Kami</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-lg">Kami siap menyambut Anda dengan hangatnya hidangan khas Sumatra Selatan.</p>
+<div class="space-y-md mb-lg">
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<h5 class="font-bold text-on-surface">Alamat</h5>
+<p class="text-on-surface-variant">Jl. Sudirman No. 123, Palembang, Sumatra Selatan</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+<div>
+<h5 class="font-bold text-on-surface">Jam Operasional</h5>
+<p class="text-on-surface-variant">Senin - Minggu: 10:00 - 21:00</p>
+</div>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="h-64 rounded-xl overflow-hidden shadow-sm">
+<div class="w-full h-full bg-surface-container flex items-center justify-center" data-location="Palembang, Indonesia">
+<div class="text-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[48px] block mb-2" data-icon="map">map</span>
+<p class="">Map Loading...</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="bg-white p-lg rounded-xl shadow-md border border-outline-variant/30">
+<h3 class="text-headline-md font-headline-md mb-md">Hubungi Lewat WhatsApp</h3>
+<form class="space-y-md">
+<div>
+<label class="text-label-md font-label-md text-on-surface mb-2 block">Nama Lengkap</label>
+<input class="w-full rounded-lg border-outline outline-none focus:border-primary px-4 py-3 bg-surface-container-lowest" placeholder="Masukkan nama Anda" required="" type="text">
+</div>
+<div>
+<label class="text-label-md font-label-md text-on-surface mb-2 block">Nomor WhatsApp</label>
+<input class="w-full rounded-lg border-outline outline-none focus:border-primary px-4 py-3 bg-surface-container-lowest" placeholder="0812..." required="" type="tel">
+</div>
+<div>
+<label class="text-label-md font-label-md text-on-surface mb-2 block">Pesan</label>
+<textarea class="w-full rounded-lg border-outline outline-none focus:border-primary px-4 py-3 bg-surface-container-lowest" placeholder="Apa yang ingin Anda tanyakan?" required="" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:brightness-110 transition-all" type="submit">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+                            Kirim Pesan ke WhatsApp
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-secondary-container dark:bg-surface-container-highest w-full py-xl">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md text-on-secondary-container mb-md">Singgah Kudai</div>
+<p class="text-on-secondary-fixed-variant text-body-md mb-md leading-relaxed">
+                    Menghadirkan keajaiban rasa dari jantung Sumatra Selatan ke piring Anda.
+                </p>
+<div class="flex gap-md">
+<a class="text-primary hover:opacity-100 opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+</div>
+</div>
+<div>
+<h6 class="text-label-md font-label-md text-on-secondary-container uppercase tracking-wider mb-md">Quick Links</h6>
+<ul class="space-y-sm">
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#about">About Us</a></li>
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#menu">Our Menu</a></li>
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#faq">FAQ</a></li>
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#contact">Location</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-label-md font-label-md text-on-secondary-container uppercase tracking-wider mb-md">Company</h6>
+<ul class="space-y-sm">
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#">Terms of Service</a></li>
+<li class=""><a class="text-on-secondary-fixed-variant hover:text-primary transition-colors text-body-md" href="#">Partnership</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-label-md font-label-md text-on-secondary-container uppercase tracking-wider mb-md">Newsletter</h6>
+<p class="text-on-secondary-fixed-variant text-body-md mb-md">Dapatkan info promo &amp; menu baru.</p>
+<div class="flex gap-xs">
+<input class="w-full rounded-lg border-none bg-white px-4 py-2 outline-none focus:ring-1 focus:ring-primary text-body-md" placeholder="Email" type="email">
+<button class="bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop mt-xl pt-md border-t border-on-secondary-container/10 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="text-label-sm font-label-sm text-on-secondary-fixed-variant">
+                © 2024 Singgah Kudai. Authentically South Sumatran.
+            </p>
+<div class="flex gap-md">
+<span class="text-label-sm font-label-sm text-on-secondary-fixed-variant">Buka Setiap Hari 10:00 - 21:00</span>
+</div>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.material-symbols-outlined');
+            
+            const isOpen = content.style.maxHeight !== '0px' && content.style.maxHeight !== '';
+            
+            // Close all other accordions
+            document.querySelectorAll('#faq div div').forEach(el => {
+                if(el !== content) el.style.maxHeight = '0px';
+            });
+            document.querySelectorAll('#faq button span.material-symbols-outlined').forEach(el => {
+                if(el !== icon) el.style.transform = 'rotate(0deg)';
+            });
+
+            if (isOpen) {
+                content.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        function toggleMobileMenu() {
+            // Simplified for logic purposes
+            alert('Menu mobile functionality would expand the nav links here.');
+        }
+
+        // Initialize scroll reveal animations for cards
+        window.addEventListener('scroll', () => {
+            const elements = document.querySelectorAll('.group');
+            elements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 100) {
+                    el.classList.add('opacity-100', 'translate-y-0');
+                    el.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        });
+    </script>
+
+
+<div id="cart-drawer" class="fixed inset-0 z-[60] hidden"><div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="toggleCart()"></div><div class="absolute right-0 top-0 h-full w-full max-w-md bg-surface shadow-xl flex flex-col"><div class="p-md border-b border-outline-variant flex justify-between items-center bg-primary text-on-primary"><h2 class="text-headline-md font-headline-md">Keranjang Belanja</h2><button onclick="toggleCart()" class="material-symbols-outlined">close</button></div><div id="cart-items" class="flex-grow overflow-y-auto p-md space-y-md"></div><div class="p-md border-t border-outline-variant bg-surface-container-low"><div class="flex justify-between items-center mb-md"><span class="font-bold text-body-lg">Total</span><span id="cart-total" class="text-primary font-bold text-headline-md">Rp 0</span></div><div class="space-y-sm"><input id="checkout-name" type="text" placeholder="Nama Lengkap" class="w-full rounded-lg border-outline p-3 bg-white"><textarea id="checkout-address" placeholder="Alamat Pengiriman" class="w-full rounded-lg border-outline p-3 bg-white" rows="2"></textarea><textarea id="checkout-note" placeholder="Catatan (Opsional)" class="w-full rounded-lg border-outline p-3 bg-white" rows="1"></textarea><button onclick="checkout()" class="w-full bg-primary text-on-primary py-4 rounded-lg font-bold flex items-center justify-center gap-2 hover:brightness-110 transition-all"><span class="material-symbols-outlined">shopping_cart_checkout</span>Checkout via WhatsApp</button></div></div></div></div><script>let cart = JSON.parse(localStorage.getItem('singgah_kudai_cart')) || []; function saveCart() { localStorage.setItem('singgah_kudai_cart', JSON.stringify(cart)); renderCart(); } function addToCart(name, price) { const existing = cart.find(item => item.name === name); if (existing) { existing.quantity += 1; } else { cart.push({ name, price, quantity: 1 }); } saveCart(); toggleCart(true); } function removeFromCart(index) { cart.splice(index, 1); saveCart(); } function toggleCart(forceOpen = false) { const drawer = document.getElementById('cart-drawer'); if (forceOpen) drawer.classList.remove('hidden'); else drawer.classList.toggle('hidden'); } function renderCart() { const container = document.getElementById('cart-items'); const totalEl = document.getElementById('cart-total'); if (!container) return; container.innerHTML = cart.length === 0 ? '<p class="text-center text-on-surface-variant py-xl">Keranjang Anda kosong</p>' : ''; let total = 0; cart.forEach((item, index) => { total += item.price * item.quantity; container.innerHTML += `<div class="flex justify-between items-center bg-white p-3 rounded-lg border border-outline-variant/30"><div><h4 class="font-bold">${item.name}</h4><p class="text-sm text-on-surface-variant">${item.quantity} x Rp ${item.price.toLocaleString()}</p></div><button onclick="removeFromCart(${index})" class="text-error material-symbols-outlined">delete</button></div>`; }); totalEl.innerText = `Rp ${total.toLocaleString()}`; } function checkout() { const name = document.getElementById('checkout-name').value; const address = document.getElementById('checkout-address').value; const note = document.getElementById('checkout-note').value || '-'; if (!name || !address) { alert('Mohon isi nama dan alamat pengiriman'); return; } let itemsText = cart.map(item => `${item.name} x ${item.quantity}`).join('\n'); let total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0); const message = `Halo Singgah Kudai, saya ingin memesan:\n${itemsText}\nTotal: Rp ${total.toLocaleString()}\n\nNama: ${name}\nAlamat: ${address}\nCatatan: ${note}`; window.open(`https://wa.me/6288297929585?text=${encodeURIComponent(message)}`, '_blank'); } renderCart();</script></body></html>
